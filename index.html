@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of an Information Technology student.">
+  <meta name="theme-color" content="#11111b">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="dark">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo">Kean<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode">☀️</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="loadingMessage" class="status-message container" role="status">Loading portfolio...</div>
+    <div id="errorMessage" class="error-message container" role="alert" hidden>
+      <strong>Unable to load portfolio information.</strong>
+      <button id="retryButton" class="secondary-btn" type="button">Try again</button>
+    </div>
+
+    <section id="home" class="hero section">
+      <div class="container hero-content" id="heroContent"></div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+        <div id="aboutContent" class="about-content"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="section-label">WHAT I AM LEARNING</p>
+        <h2 class="section-title">My Skills</h2>
+        <div id="skillsContainer" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="section-label">ACADEMIC WORK AND PRACTICE</p>
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-controls">
+          <label class="visually-hidden" for="projectSearch">Search projects</label>
+          <input type="search" id="projectSearch" placeholder="Search projects or technologies...">
+          <label class="visually-hidden" for="projectFilter">Filter projects by category</label>
+          <select id="projectFilter"><option value="all">All categories</option></select>
+        </div>
+        <div id="projectsContainer" class="projects-grid"></div>
+        <p id="noProjects" class="empty-message" hidden>No projects match your search.</p>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <p class="section-label">MY ACADEMIC BACKGROUND</p>
+        <h2 class="section-title">Education</h2>
+        <div id="educationContainer" class="education-list"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <p class="section-label">LET'S CONNECT</p>
+        <h2 class="section-title">Contact Me</h2>
+        <div id="contactContent"></div>
+        <div id="socialContainer" class="social-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" id="footerContent"></div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" hidden>↑</button>
+</body>
+</html>

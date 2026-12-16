@@ -1,0 +1,99 @@
+{
+  "personalInfo": {
+    "fullName": "Kean Carl C. Bustamante",
+    "firstName": "Kean",
+    "section": "CSFV1",
+    "yearLevel": "3rd Year",
+    "role": "BSIT Student | Aspiring Web Developer",
+    "tagline": "Passionate about technology, programming, and building creative digital solutions.",
+    "profileImage": "images/Keeaan.jpg",
+    "about": "I am an Information Technology student at Caraga State University - Main Campus. I am interested in programming, web development, and learning how technology can solve practical problems.",
+    "background": "Through academic activities, I have explored web development, database management, API development, computer vision, and machine learning.",
+    "interests": [
+      "Web Development",
+      "Programming",
+      "Database Management",
+      "Artificial Intelligence",
+      "Computer Vision"
+    ],
+    "goals": "My goal is to continue improving my technical and problem-solving skills and become a skilled IT professional.",
+    "ctaText": "Explore My Projects",
+    "ctaLink": "#projects"
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/keancarlbustamante"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/bustamante.kean.carl/"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": [
+        "JavaScript",
+        "PHP",
+        "Python",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "DOM Manipulation",
+        "JSON"
+      ]
+    },
+    {
+      "category": "Tools and Technologies",
+      "items": [
+        "Visual Studio Code",
+        "Git and GitHub",
+        "MySQL",
+        "OpenCV",
+        "PyTorch"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University - Main Campus",
+      "program": "Bachelor of Science in Information Technology",
+      "year": "2024-Present",
+      "description": "Studying information technology and developing skills in programming, web development, databases, and modern computing technologies."
+    }
+  ],
+  "projects": [
+    {
+      "title": "paper-detection-opencv",
+      "description": "A simple brightness-based demonstration. It detects bright regions, not paper with certainty. Other bright objects or background areas may also be detected, and some papers may be missed.",
+      "category": "Web Development",
+      "link": "#contact"
+    },
+    {
+      "title": "Parking Management System",
+      "description": "A system where users can manage parking spaces and track vehicle entries and exits.",
+      "category": "Backend Development",
+      "link": "#contact"
+    },
+    {
+      "title": "BBC Tutorhub",
+      "description": "From stuck to sorted in three steps. Big questions. Brighter futures. Together. Find a peer tutor who understands your course, your questions, and your pace. Every session is completely free for CCIS students.",
+      "category": "Computer Vision",
+      "link": "#contact"
+    }
+  ],
+  "contact": {
+    "email": "keancarl.bustamante@carsu.edu.ph",
+    "message": "Have a question or want to connect? Feel free to send me an email."
+  },
+  "footer": {
+    "siteName": "Kean Carl C. Bustamante",
+    "copyright": "2026 Kean C. Bustamante | CSFV1. All rights reserved."
+  }
+}
